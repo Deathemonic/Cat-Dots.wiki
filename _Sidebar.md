@@ -1,4 +1,4 @@
--[Home](./Home)
+- [Home](./Home)
  *[Intro](./Intro)
 -[Install](./Installation)
  *[Pre Installation](./Pre-Installation)
