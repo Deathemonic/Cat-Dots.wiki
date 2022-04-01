@@ -1,0 +1,2 @@
+# Installation
+It actually easy to do, First go to the [release](https://github.com/deathemonic/cat-dots/releases) page and download the bash file, now copy and paste this command on you terminal ``chmod +x install.sh`` and then press enter and also copy an paste this command ``./install.sh`` and press enter make sure you in the directory of the downloaded file
