@@ -1,13 +1,11 @@
 # Installation
 ## Easy and Quick Method
-To install the dots you need to download the ``install.sh`` in the [release](https://github.com/deathemonic/cat-dots/releases), and after that open up your terminal and make sure you cd in the directory where the downloaded file is located and type 
-``sh
-chmod +x install.sh``
-and press enter and then type 
-``sh
+To install the dots you need to download the ``install.sh`` in the [release](https://github.com/deathemonic/cat-dots/releases), and after that open up your terminal and make sure you cd in the directory where the downloaded file is located and then copy and paste this command
+```sh
+chmod +x install.sh
 ./install.sh
-``
-there should should text output if it says **done** the installation is done.
+```
+after that there should should text output if it says **done** the installation is done.
 ## Manual Method
 This useful if you want to install a specific config, First make a directory on where to put your files like ``~/.dotfiles`` or anything you can name it whatever you want and then go to that directory you just created and clone the repo by opening your terminal and cd to the directory you made, after that type:
 ``sh
