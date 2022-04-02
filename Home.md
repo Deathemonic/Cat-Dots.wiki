@@ -1,1 +1,1 @@
-Welcome to the Cat-Dots wiki!
+Use the sidebar to navigate
