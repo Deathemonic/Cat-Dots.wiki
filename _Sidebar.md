@@ -1,7 +1,7 @@
 - [Home](./Home)
     * [Intro](./Intro)
 - Install
-    * Pre Installation
+    * [Pre Installation](./Pre-Installation)
       * [Dependencies](./Dependencies)
       * [Fonts](./Fonts)
     * [Installation](./Installation)
