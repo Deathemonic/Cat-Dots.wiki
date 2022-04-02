@@ -11,22 +11,28 @@ For Archcraft it provides brightness controls and volume controls for dunst pre 
 * [Eww](https://github.com/elkowar/eww)
 * [Dunst](https://dunst-project.org/)
 * [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)
-* [zsh](https://en.wikipedia.org/wiki/Z_shell)
+* [zsh](https://wiki.archlinux.org/title/zsh)
 * [omz](https://ohmyz.sh/)
+* [kitty](https://github.com/kovidgoyal/kitty)
 
 **Other Dependencies**
-* X11
+* [Xorg](https://wiki.archlinux.org/title/xorg)
 * GTK3
-* Pulseaudio
-* amixer
-* Alsa
-* zsh
-* bluez
-* brightnessctl
+  * [gnome-themes-extra](https://gitlab.gnome.org/GNOME/gnome-themes-extra)
+  or
+  * [gnome-themes-standard](https://github.com/cosimoc/gnome-themes-standard)
+  * [Murrine Engine](https://wiki.ubuntu.com/Artwork/Documentation/Murrine)
+* [Pulseaudio](https://wiki.archlinux.org/title/PulseAudio)
+* [Alsa](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture)
+  * amixer
+  * alsa-utils
+* [zsh](https://wiki.archlinux.org/title/zsh)
+* [bluez](https://wiki.archlinux.org/title/bluetooth)
+* [brightnessctl](https://github.com/Hummer12007/brightnessctl)
 * [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)
 
 ## Note
-I won't provide specific installation of the packages of every distro, Also other dependencies are still needed
+I won't provide specific installation of the packages of every distro, Also other dependencies are still needed, for missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The optional dependencies is on the Post-Installion page
 
 # Fonts
 It important to install the required font for this installation or else it might look weird like Font Icons
@@ -36,11 +42,11 @@ You need this following Fonts:
   * [Jetbrains Mono](https://www.jetbrains.com/mono/)
   * [Iosevka](https://github.com/be5invis/Iosevka)
 * Nerd Fonts
-  * (Jetbrains Mono Nerd Font)[https://www.nerdfonts.com/font-downloads]
-  * (Iosevka Nerd Font)[https://www.nerdfonts.com/font-downloads]
+  * [Jetbrains Mono Nerd Font](https://www.nerdfonts.com/font-downloads)
+  * [Iosevka Nerd Font](https://www.nerdfonts.com/font-downloads)
 * Optional
-  * (Font Awesome)[https://fontawesome.com]
-  * (Material Font)[https://developers.google.com/fonts/docs/material_icons]
+  * [Font Awesome](https://fontawesome.com)
+  * [Material Font](https://developers.google.com/fonts/docs/material_icons)
 
 ## Note
 You must enable UTF-8 or else icon fonts won't work but most distros already enable it at default
