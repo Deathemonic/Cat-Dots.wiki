@@ -5,6 +5,7 @@
       * [Dependencies](./Dependencies)
       * [Fonts](./Fonts)
     * [Installation](./Installation)
+      * [Easy Method](./Quick-and-Easy-Method)
     * [Post Installation](Post-Installation)
 - [Debugging](./Debugging)
 
