@@ -11,5 +11,5 @@ This useful if you want to install a specific config, First make a directory on 
 ```sh
 git clone https://github.com/deathemonic/cat-dots.git
 ``` 
-and press enter it should download the repo after that you can cd to the repo and you can manually copy the config in your configuration folder
+And press enter it should download the repo after that you can cd to the repo and you can manually copy the config in your configuration folder
 ### Manual Copy (WIP) 
