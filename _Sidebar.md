@@ -5,7 +5,7 @@
       * [Dependencies](./Dependencies)
       * [Fonts](./Fonts)
     * [Installation](./Installation)
-      * [Easy Method](./Quick-and-Easy-Method)
+      * [Easy Method](https://github.com/Deathemonic/Cat-Dots/wiki/Installation#quick-and-easy-method)
       * [Manual Method](./Manual-Method)
     * [Post Installation](Post-Installation)
 - [Debugging](./Debugging)
