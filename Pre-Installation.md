@@ -1,16 +1,30 @@
 # Dependencies
+First you need a Operating System, I recommend [Archcraft](https://archcraft.io) because it has pre installed packages so you won't go to the hassle of installing dependencies and installing [Arch Linux](https://archlinux.org) plus you get access to the AUR. Or you can use [Manjaro](https://manjaro.org), [Arco](https://arcolinux.com), [Pop OS](https://pop.system76.com/), [Gento](https://www.gento.org), or [Arch Linux](https://archlinux.org) it doesn't matter 
+
+* [bspwm](https://github.com/baskerville/bspwm)
+* [sxhkd](https://github.com/baskerville/sxhkd)
+* Polybar
+* Rofi
+* Eww
+* Dunst
+* 
+
+## Note
+I won't provide specific installation of the packages of every distro
 
 # Fonts
 It important to install the required font for this installation or else it might look weird like Font Icons
 ## Installing Fonts
 You need this following Fonts:
 * Normal Fonts
-  * Jetbrains Mono
-  * Iosevka
+  * [Jetbrains Mono](https://www.jetbrains.com/mono/)
+  * [Iosevka](https://github.com/be5invis/Iosevka)
 * Nerd Fonts
-  * Jetbrains Mono Nerd Font
-  * Iosevka Nerd Font
+  * (Jetbrains Mono Nerd Font)[https://www.nerdfonts.com/font-downloads]
+  * (Iosevka Nerd Font)[https://www.nerdfonts.com/font-downloads]
 * Optional
+  * (Font Awesome)[https://fontawesome.com]
+  * (Material Font)[https://developers.google.com/fonts/docs/material_icons]
 
 ## Note
-You must enable UTF-8 or else icon fonts won't work but most distros already enable it at default.
+You must enable UTF-8 or else icon fonts won't work but most distros already enable it at default
