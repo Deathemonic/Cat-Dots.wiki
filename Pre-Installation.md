@@ -1,7 +1,7 @@
 # Dependencies
 First you need a Operating System, I recommend [Archcraft](https://archcraft.io) because it has pre installed packages so you won't go to the hassle of installing dependencies and installing [Arch Linux](https://archlinux.org) plus you get access to the AUR. Or you can use [Manjaro](https://manjaro.org), [Arco](https://arcolinux.com), [Pop OS](https://pop.system76.com/), [Gento](https://www.gento.org), or [Arch Linux](https://archlinux.org) it doesn't matter
 
-For Archcraft it provides brightness controls and volume controls for dunst pre installed
+For [Archcraft](https://archcraft.io) it provides brightness controls and volume controls for [dunst](https://dunst-project.org) pre installed
 
 **Needed Dependencies**
 * [bspwm](https://github.com/baskerville/bspwm)
@@ -17,7 +17,7 @@ For Archcraft it provides brightness controls and volume controls for dunst pre 
 
 **Other Dependencies**
 * [Xorg](https://wiki.archlinux.org/title/xorg)
-* GTK3
+* [GTK3](https://www.gtk.org/)
   * [gnome-themes-extra](https://gitlab.gnome.org/GNOME/gnome-themes-extra)
   or
   * [gnome-themes-standard](https://github.com/cosimoc/gnome-themes-standard)
@@ -32,7 +32,7 @@ For Archcraft it provides brightness controls and volume controls for dunst pre 
 * [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)
 
 ## Note
-I won't provide specific installation of the packages of every distro, Also other dependencies are still needed, for missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The optional dependencies is on the Post-Installion page
+I won't provide specific installation of the packages of every distro, Also other dependencies are still needed, for missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The optional dependencies is on the [Post-Installion](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) page
 
 # Fonts
 It important to install the required font for this installation or else it might look weird like Font Icons
