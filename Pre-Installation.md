@@ -3,6 +3,7 @@ First you need a Operating System, I recommend [Archcraft](https://archcraft.io)
 
 For Archcraft it provides brightness controls and volume controls for dunst pre installed
 
+**Needed Dependencies**
 * [bspwm](https://github.com/baskerville/bspwm)
 * [sxhkd](https://github.com/baskerville/sxhkd)
 * [Polybar](https://github.com/polybar/polybar)
@@ -13,7 +14,7 @@ For Archcraft it provides brightness controls and volume controls for dunst pre 
 * [zsh](https://en.wikipedia.org/wiki/Z_shell)
 * [omz](https://ohmyz.sh/)
 
-Other Dependencies
+**Other Dependencies**
 * X11
 * GTK3
 * Pulseaudio
@@ -24,10 +25,8 @@ Other Dependencies
 * brightnessctl
 * [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)
 
-Optional Dependencies
-
 ## Note
-I won't provide specific installation of the packages of every distro
+I won't provide specific installation of the packages of every distro, Also other dependencies are still needed
 
 # Fonts
 It important to install the required font for this installation or else it might look weird like Font Icons
