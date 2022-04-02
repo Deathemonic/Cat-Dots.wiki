@@ -1,4 +1,4 @@
-- Home
+- [Home](./Home)
     * [Intro](./Intro)
 - Install
     * Pre Installation
