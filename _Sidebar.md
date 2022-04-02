@@ -1,5 +1,5 @@
 - [Home](./Home)
-    * [Intro](./Intro)
+    * [Intro](https://github.com/Deathemonic/Cat-Dots/wiki#intro)
 - Install
     * [Pre Installation](./Pre-Installation)
       * [Dependencies](./Dependencies)
