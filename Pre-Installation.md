@@ -32,7 +32,7 @@ For [Archcraft](https://archcraft.io) it provides brightness controls and volume
 * [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)
 
 ## Note
-I won't provide specific installation of the packages of every distro, Also **Other Dependencies** are still needed, for missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The **Optional Dependencies** is on the [Post-Installion](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) page
+I won't provide specific installation of the packages of every distro, Also **Other Dependencies** are still needed, For missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The **Optional Dependencies** is on the [Post-Installion](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) page
 
 # Fonts
 It important to install the required font for this installation or else it might look weird like Font Icons
