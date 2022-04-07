@@ -35,6 +35,10 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Bluetooth Rofi      | [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth)                |
 | Image Viewer        | [feh](https://feh.finalrewind.org/)                                          |
 | Network Dmenu       | [networkmanager-dmenu](https://github.com/firecat53/networkmanager-dmenu)    |
+| Password Promt      | [gnome-polkit](https://wiki.archlinux.org/title/Polkit#Installation)         |
+| Music Daemon        | [MPD](https://wiki.archlinux.org/title/Music_Player_Daemon)                  |
+| MPD Client          | [ncmpcpp](https://git.janouch.name/p/nncmpp/)                                |
+| Super Key           | [ksuperkey](https://github.com/hanschen/ksuperkey)                           |
 
 **Extra Dependencies**
 
