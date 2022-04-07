@@ -17,7 +17,7 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Launcher        | [Rofi](https://github.com/davatorium/rofi)                                  |
 | Notification    | [Dunst](https://dunst-project.org/)                                         |
 | Bar             | [Polybar](https://github.com/polybar/polybar)                               |
-| Lockscreen      | [i3lock-color]()                                                            |
+| Lockscreen      | [i3lock-color](https://github.com/Raymo111/i3lock-color)                    |
 
 **Other Dependencies**
 
@@ -28,21 +28,24 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Audio (Pulse)       | [Pulseaudio](https://wiki.archlinux.org/title/PulseAudio)                    |
 | Audio (Alsa)        | [Alsa](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture)   |
 | Brightness          | [brightnessctl](https://github.com/Hummer12007/brightnessctl)                |
-| Volume              | [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)                      |
+| Volume              | [volumectl](https://github.com/vially/volumectl)                             |
 | Bluetooth           | [bluez](https://wiki.archlinux.org/title/bluetooth)                          |
 | Function Keys       | [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)                      |
 | Bluetooth Rofi      | [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth)                |
+| Image Viewer        | [feh](https://feh.finalrewind.org/)                                          |
 
-**Installation Dependencies**
+**Extra Dependencies**
 
 + **Extra GTK Dependencies** 
   * [gnome-themes-extra](https://gitlab.gnome.org/GNOME/gnome-themes-extra)
   or
   * [gnome-themes-standard](https://github.com/cosimoc/gnome-themes-standard)
   * [Murrine Engine](https://wiki.ubuntu.com/Artwork/Documentation/Murrine)
++ **Extra Pulseaudio Dependencies**
+  * [pulseaudio-alsa](https://archlinux.org/packages/?name=pulseaudio-alsa)
+  * [pulseaudio-bluetooth](https://archlinux.org/packages/?name=pulseaudio-bluetooth)
 + **Extra Alsa Dependencies**  
-  * amixer
-  * alsa-utils
+  * [alsa-utils](https://archlinux.org/packages/?name=alsa-utils)
 
 ## Note
 I won't provide specific installation of the packages of every distro, Also **Other Dependencies** are still needed, For missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The **Optional Dependencies** is on the [Post-Installion](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) page
