@@ -3,33 +3,45 @@ First you need a Operating System, I recommend [Archcraft](https://archcraft.io)
 
 For [Archcraft](https://archcraft.io) it provides brightness controls and volume controls for [dunst](https://dunst-project.org) pre installed
 
+You need to install this dependencies manually if your not in [Arch Linux](https://archlinux.org), If you are this will automatically install this for you in the [install script](https://github.com/Deathemonic/Cat-Dots)
+
 **Needed Dependencies**
-* [bspwm](https://github.com/baskerville/bspwm)
-* [sxhkd](https://github.com/baskerville/sxhkd)
-* [Polybar](https://github.com/polybar/polybar)
-* [Rofi](https://github.com/davatorium/rofi)
-* [Eww](https://github.com/elkowar/eww)
-* [Dunst](https://dunst-project.org/)
-* [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)
-* [zsh](https://wiki.archlinux.org/title/zsh)
-* [omz](https://ohmyz.sh/)
-* [kitty](https://github.com/kovidgoyal/kitty)
+
+| Dependencies    | Packages                                                                    |
+| --------------- | --------------------------------------------------------------------------- |
+| WM              | [bspwm](https://github.com/baskerville/bspwm)                               |
+| Keybinds        | [sxhkd](https://github.com/baskerville/sxhkd)                               |
+| Terminal        | [kitty](https://github.com/kovidgoyal/kitty)                                |
+| Shell           | [zsh](https://wiki.archlinux.org/title/zsh) and [omz](https://ohmyz.sh/)    |
+| Compositor      | [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)                     |
+| Launcher        | [Rofi](https://github.com/davatorium/rofi)                                  |
+| Notification    | [Dunst](https://dunst-project.org/)                                         |
+| Bar             | [Polybar](https://github.com/polybar/polybar)                               |
 
 **Other Dependencies**
-* [Xorg](https://wiki.archlinux.org/title/xorg)
-* [GTK3](https://www.gtk.org/)
+
+| Dependencies        | Packages                                                                     |
+| ------------------- | ---------------------------------------------------------------------------- |
+| Display Manager     | [Xorg](https://wiki.archlinux.org/title/xorg)                                |
+| Theming (GTK)       | [GTK3](https://www.gtk.org/)                                                 |
+| Audio (Pulse)       | [Pulseaudio](https://wiki.archlinux.org/title/PulseAudio)                    |
+| Audio (Alsa)        | [Alsa](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture)   |
+| Brightness          | [brightnessctl](https://github.com/Hummer12007/brightnessctl)                |
+| Volume              | [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)                      |
+| Bluetooth           | [bluez](https://wiki.archlinux.org/title/bluetooth)                          |
+| Function Keys       | [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)                      |
+| Bluetooth Rofi      | [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth)                |
+
+**Installation Dependencies**
+
++ **Extra GTK Dependencies** 
   * [gnome-themes-extra](https://gitlab.gnome.org/GNOME/gnome-themes-extra)
   or
   * [gnome-themes-standard](https://github.com/cosimoc/gnome-themes-standard)
   * [Murrine Engine](https://wiki.ubuntu.com/Artwork/Documentation/Murrine)
-* [Pulseaudio](https://wiki.archlinux.org/title/PulseAudio)
-* [Alsa](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture)
++ **Extra Alsa Dependencies**  
   * amixer
   * alsa-utils
-* [zsh](https://wiki.archlinux.org/title/zsh)
-* [bluez](https://wiki.archlinux.org/title/bluetooth)
-* [brightnessctl](https://github.com/Hummer12007/brightnessctl)
-* [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)
 
 ## Note
 I won't provide specific installation of the packages of every distro, Also **Other Dependencies** are still needed, For missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The **Optional Dependencies** is on the [Post-Installion](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) page
