@@ -36,3 +36,29 @@ First Box Color: #89DCEB | Second Box Color: #1E1E2E | Third Box Color: #1A1826 
 ``
 It should look like this:
 ![Enhancer Preview](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/EnhancerYT.png)
+
+## Firefox
+For firefox you can use Catppuccin's [guide](https://github.com/catppuccin/firefox) or you can use [cascade](https://github.com/andreasgrafen/cascade)
+
+### Cascade Method
+![Cascade Preview]()
+To install it follow this guide:
+1. Type `about:config` into your URL bar. Click on the **I accept the risk** button if you're shown a warning.
+2. Seach for **`toolkit.legacyUserProfileCustomizations.stylesheets`**, **`layers.acceleration.force-enabled`**, **`gfx.webrender.all`** and **`svg.context-properties.content.enabled`** and set them to **`true`**.
+3. Go to your profile folder:
+    `$HOME/.mozilla/firefox/######.default-release/`
+4. If it doesn't exist already create a folder called `chrome`.
+5. Copy this ``[userchrome.css](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/Cascade.png)`` into that folder
+
+## GTK
+For gtk theming follow this guides provided by Catppuccin:
+[GTK](https://github.com/catppuccin/gtk), [Cursors](https://github.com/catppuccin/cursors), [paparius-folder](https://github.com/catppuccin/papirus-folders)
+
+## NVChad
+For [nvchad](https://nvchad.github.io/config/Custom%20config) / Neovim you need to install nvchad first the installation is in nvchad website ``https://nvchad.github.io/config/Custom%20config`` after that just set the theme to catppuccin
+
+## ETC
+For other stuff please go to Catppuccin's Repositories ``https://github.com/orgs/catppuccin/repositories`` for more catppuccin theming
+
+# Optional Dependencies
+
