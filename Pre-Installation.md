@@ -17,6 +17,7 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Launcher        | [Rofi](https://github.com/davatorium/rofi)                                  |
 | Notification    | [Dunst](https://dunst-project.org/)                                         |
 | Bar             | [Polybar](https://github.com/polybar/polybar)                               |
+| Lockscreen      | [i3lock-color]()                                                            |
 
 **Other Dependencies**
 
