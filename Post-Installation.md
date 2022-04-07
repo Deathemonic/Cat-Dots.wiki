@@ -5,6 +5,8 @@ If your still not satisfied there's more configuration make it Catppuccin as eve
 Starting of spotify you need this dependencies
 [**Spicetify**](https://spicetify.app/)
 
+I recommend install a ad-block plugin first if you don't want ads
+
 You can use this [guide](https://github.com/catppuccin/spicetify) on how to install catppuccin theme in spotify
 
 ![Dribblish Preview](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/Spotify/Spotify-2.png)
@@ -19,6 +21,7 @@ spicetify apply
 ```
 
 ## Discord
+For discord you can follow Catppuccin's [guide](https://github.com/catppuccin/discord)
 
 ## YouTube
 For YouTube you can use Catppuccin's [guide](https://github.com/catppuccin/YouTube) or you can use [Enhancer for YouTube](https://www.mrfdev.com/enhancer-for-youtube) extension
