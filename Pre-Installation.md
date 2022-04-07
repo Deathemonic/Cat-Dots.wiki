@@ -24,7 +24,7 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 
 | Dependencies        | Packages                                                                     |
 | ------------------- | ---------------------------------------------------------------------------- |
-| Display Manager     | [Xorg](https://wiki.archlinux.org/title/xorg)                                |
+| Display Server      | [Xorg](https://wiki.archlinux.org/title/xorg)                                |
 | Theming (GTK)       | [GTK3](https://www.gtk.org/)                                                 |
 | Audio (Pulse)       | [Pulseaudio](https://wiki.archlinux.org/title/PulseAudio)                    |
 | Audio (Alsa)        | [Alsa](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture)   |
@@ -34,6 +34,7 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Function Keys       | [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)                      |
 | Bluetooth Rofi      | [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth)                |
 | Image Viewer        | [feh](https://feh.finalrewind.org/)                                          |
+| Network Dmenu       | [networkmanager-dmenu](https://github.com/firecat53/networkmanager-dmenu)    |
 
 **Extra Dependencies**
 
