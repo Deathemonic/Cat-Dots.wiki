@@ -18,3 +18,16 @@ spicetify apply
 ```
 
 ## Discord
+
+## YouTube
+For YouTube you can use Catppuccin's [guide](https://github.com/catppuccin/YouTube) or you can use [Enhancer for YouTube](https://www.mrfdev.com/enhancer-for-youtube) extension
+
+### Enhancer for YouTube
+You need to install that extension it's available at [chrome](https://chrome.google.com/webstore/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle) and [firefox](https://addons.mozilla.org/en-US/firefox/addon/enhancer-for-youtube/)
+
+Next Click the extension and then go to Themes and enable Dark Theme and then select YouTube-DeepDark (custom) and use this values
+``
+First Box Color: #89DCEB | Second Box Color: #1E1E2E | Third Box Color: #1A1826 | Fourth Box Color: #161320 | Fifth Box Color: #D9E0EE | Sixth Box Color: #988BA2 | Seventh Box Color: #302D41
+``
+It should look like this:
+![Preview](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/EnhancerYT.png)
