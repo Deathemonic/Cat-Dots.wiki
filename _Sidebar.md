@@ -11,6 +11,7 @@
       * [Extra Setup](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#extra-setup)
       * [Optional Dependencies](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#optional-dependencies)
 - [Debugging](./Debugging)
+- [FAQ](./FAQ)
 
 
       
