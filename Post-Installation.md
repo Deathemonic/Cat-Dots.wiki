@@ -41,14 +41,14 @@ It should look like this:
 For firefox you can use Catppuccin's [guide](https://github.com/catppuccin/firefox) or you can use [cascade](https://github.com/andreasgrafen/cascade)
 
 ### Cascade Method
-![Cascade Preview]()
+![Cascade Preview](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/Cascade.png)
 To install it follow this guide:
 1. Type `about:config` into your URL bar. Click on the **I accept the risk** button if you're shown a warning.
 2. Seach for **`toolkit.legacyUserProfileCustomizations.stylesheets`**, **`layers.acceleration.force-enabled`**, **`gfx.webrender.all`** and **`svg.context-properties.content.enabled`** and set them to **`true`**.
 3. Go to your profile folder:
     `$HOME/.mozilla/firefox/######.default-release/`
 4. If it doesn't exist already create a folder called `chrome`.
-5. Copy this ``[userchrome.css](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/Cascade.png)`` into that folder
+5. Copy this ``[userchrome.css]()`` into that folder
 
 ## GTK
 For gtk theming follow this guides provided by Catppuccin:
@@ -57,8 +57,21 @@ For gtk theming follow this guides provided by Catppuccin:
 ## NVChad
 For [nvchad](https://nvchad.github.io/config/Custom%20config) / Neovim you need to install nvchad first the installation is in nvchad website ``https://nvchad.github.io/config/Custom%20config`` after that just set the theme to catppuccin
 
+## Startpage
+For startpage just link the index.html to your home page 
+
+``$HOME/.startpage/index.html``
+
 ## ETC
 For other stuff please go to Catppuccin's Repositories ``https://github.com/orgs/catppuccin/repositories`` for more catppuccin theming
 
 # Optional Dependencies
 
+| Dependencies    | Packages                                                                    |
+| --------------- | --------------------------------------------------------------------------- |
+| Vim             | [nvim](https://neovim.io/)                                                  |
+| IDE             | [VSCodium](https://vscodium.com/)                                           |
+| Display Manager | [sddm](https://github.com/sddm/sddm)                                        |
+| Spotify         | [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)                     |
+| Discord         | [Discord](https://github.com/davatorium/rofi)                               |
+| Visualizer      | [Cava]
