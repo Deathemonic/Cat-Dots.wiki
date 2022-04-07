@@ -18,6 +18,7 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Notification    | [Dunst](https://dunst-project.org/)                                         |
 | Bar             | [Polybar](https://github.com/polybar/polybar)                               |
 | Lockscreen      | [i3lock-color](https://github.com/Raymo111/i3lock-color)                    |
+| Dialog          | [yad](https://github.com/v1cont/yad)
 
 **Other Dependencies**
 
