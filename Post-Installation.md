@@ -72,6 +72,8 @@ For other stuff please go to Catppuccin's Repositories ``https://github.com/orgs
 | Vim             | [nvim](https://neovim.io/)                                                  |
 | IDE             | [VSCodium](https://vscodium.com/)                                           |
 | Display Manager | [sddm](https://github.com/sddm/sddm)                                        |
-| Spotify         | [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)                     |
-| Discord         | [Discord](https://github.com/davatorium/rofi)                               |
-| Visualizer      | [Cava]
+| Spotify         | [Spotify](https://spotify.com)                                              |
+| Discord         | [Discord](https://discord.com/)                                             |
+| Visualizer      | [Cava](https://github.com/karlstav/cava)                                    |
+| Neofetch        | [Neofetch](https://github.com/dylanaraps/neofetch)                          |
+| Boot Logo       | [Plymouth](https://wiki.archlinux.org/title/plymouth)                       |
