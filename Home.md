@@ -14,4 +14,4 @@ The dots are customizable you can change it to light theme, mix the colors, chan
 ## Navigation
 **You can use the sidebar to navigate**
 
-(In case you don't know: Links are represented as words with underline click them to go a specific page for example: Please go [here](./Intro))
+(In case you don't know: Links are represented as words with underline click them to go a specific page for example: Please go [here](./Home))
