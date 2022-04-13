@@ -20,9 +20,6 @@ spicetify config color_scheme dark
 spicetify apply
 ```
 
-## Discord
-For discord you can follow Catppuccin's [guide](https://github.com/catppuccin/discord)
-
 ## YouTube
 For YouTube you can use Catppuccin's [guide](https://github.com/catppuccin/YouTube) or you can use [Enhancer for YouTube](https://www.mrfdev.com/enhancer-for-youtube) extension
 
@@ -69,11 +66,16 @@ For other stuff please go to Catppuccin's Repositories ``https://github.com/orgs
 
 | Dependencies    | Packages                                                                    |
 | --------------- | --------------------------------------------------------------------------- |
-| Vim             | [nvim](https://neovim.io/)                                                  |
-| IDE             | [VSCodium](https://vscodium.com/)                                           |
-| Display Manager | [sddm](https://github.com/sddm/sddm)                                        |
-| Spotify         | [Spotify](https://spotify.com)                                              |
-| Discord         | [Discord](https://discord.com/)                                             |
+| Vim             | [nvim](https://neovim.io/)                                                  ||
+| Display Manager | [sddm](https://github.com/sddm/sddm)                                        ||
 | Visualizer      | [Cava](https://github.com/karlstav/cava)                                    |
-| Neofetch        | [Neofetch](https://github.com/dylanaraps/neofetch)                          |
-| Boot Logo       | [Plymouth](https://wiki.archlinux.org/title/plymouth)                       |
+| Boot Logo       | [Plymouth](https://wiki.archlinux.org/title/plymouth)               
+| Color           | [Redshift](https://wiki.archlinux.org/title/redshift) |
+| Dialog          | [yad](https://github.com/v1cont/yad)|
+| GTK Themer      | [LXappearance](https://wiki.lxde.org/en/LXAppearance)
+
+# Configuring
+The configs are located at ``~/.configs/``. Please go to this [page](./Configuring) for more info at configuring.
+
+# Keybinds
+
