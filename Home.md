@@ -11,6 +11,7 @@ But unlike most dotfiles this comes with a full ass intruction set, and a instal
 The dots are customizable you can change it to light theme, mix the colors, change some configuration, or even change color pallete it all up to you.
 
 
+## Navigation
+**You can use the sidebar to navigate**
 
- **You can use the sidebar to navigate**
 (In case you don't know: Links are represented as words with underline click them to go a specific page for example: Please go [here]())
