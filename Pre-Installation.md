@@ -1,8 +1,6 @@
 # Dependencies
 First you need a Operating System, I recommend [Archcraft](https://archcraft.io) because it has pre installed packages so you won't go to the hassle of installing dependencies and installing [Arch Linux](https://archlinux.org) plus you get access to the AUR. Or you can use [Manjaro](https://manjaro.org), [Arco](https://arcolinux.com), [Pop OS](https://pop.system76.com/), [Gento](https://www.gento.org), or [Arch Linux](https://archlinux.org) it doesn't matter
 
-For [Archcraft](https://archcraft.io) it provides brightness controls and volume controls for [dunst](https://dunst-project.org) pre installed
-
 You need to install this dependencies manually if your not in [Arch Linux](https://archlinux.org), If you are this will automatically install this for you in the [install script](https://github.com/Deathemonic/Cat-Dots)
 
 **Needed Dependencies**
@@ -18,7 +16,6 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Notification    | [Dunst](https://dunst-project.org/)                                         |
 | Bar             | [Polybar](https://github.com/polybar/polybar)                               |
 | Lockscreen      | [i3lock-color](https://github.com/Raymo111/i3lock-color)                    |
-| Dialog          | [yad](https://github.com/v1cont/yad)
 
 **Other Dependencies**
 
@@ -31,7 +28,6 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Brightness          | [brightnessctl](https://github.com/Hummer12007/brightnessctl)                |
 | Volume              | [volumectl](https://github.com/vially/volumectl)                             |
 | Bluetooth           | [bluez](https://wiki.archlinux.org/title/bluetooth)                          |
-| Function Keys       | [Xbindkeys](https://wiki.archlinux.org/title/Xbindkeys)                      |
 | Bluetooth Rofi      | [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth)                |
 | Image Viewer        | [feh](https://feh.finalrewind.org/)                                          |
 | Network Dmenu       | [networkmanager-dmenu](https://github.com/firecat53/networkmanager-dmenu)    |
