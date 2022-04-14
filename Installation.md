@@ -53,6 +53,9 @@ config  fonts  home  local
 $
 ```
 The ``config`` folder contains all of the configurations and all of those are put in ``~/.config``
+
 The ``fonts`` folder contains fonts and all of those are put in ``~/.fonts``
+
 The ``home`` folder contains other configuration and all of those are put in ``~``
+
 The ``local`` folder contains scripts and all of those are put in ``~/.local`` (Note: The local folder has sub-directories)
