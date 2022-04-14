@@ -12,7 +12,7 @@
       * [Optional Dependencies](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#optional-dependencies)
       * [Configure](./Configuring)
       * [Keybinds](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#keybinds)
-- [Debugging](./Debugging)
+- [Troubleshot](./Debugging)
 - [FAQ](./FAQ)
 
 
