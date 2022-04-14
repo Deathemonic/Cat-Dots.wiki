@@ -18,3 +18,6 @@ At the moment I only have 2 dotfiles uploaded in my github but I'm working on a 
 
 ### What OS are you using?
 I use Archcraft BTW
+
+### Why there's so much information for just a simple dotfiles?
+Because I want people to know how to troubleshot the dotfiles if they run into problems and I want this as a template in my next project
