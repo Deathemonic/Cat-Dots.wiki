@@ -37,7 +37,8 @@ You need to install this dependencies manually if your not in [Arch Linux](https
 | Super Key           | [ksuperkey](https://github.com/hanschen/ksuperkey)                           |
 
 **Extra Dependencies**
-
++ **Extra Rofi Dependencies**
+  * [dmenu ](https://tools.suckless.org/dmenu/)
 + **Extra GTK Dependencies** 
   * [gnome-themes-extra](https://gitlab.gnome.org/GNOME/gnome-themes-extra)
   or
