@@ -1,6 +1,6 @@
 # Fixes
 
-## Brightness and Network doesn't show
+## Brightness and Network doesn't show in polybar
 Please to the [configuration page](https://github.com/Deathemonic/Cat-Dots/wiki/Configuring) for a fix on that
 
 ## Fonts not showing
