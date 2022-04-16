@@ -2,7 +2,7 @@
 It more like a guide page but it shows you how to install the dots and to troubleshoot some problems in case you run in to them.
 
 ## About
-This is just someone's dotfiles and I heavavlt and I decided to release it to the public.
+It's based on Manas140's dotfiles but I tweaked it added some extra stuff.
 
 This dots uses BSPWM as a window manger, it's tiling windows manger similar to dwm or i3. It uses SXHKD as it's key daemon. And this dots uses Catppuccin Color Palette.
 
