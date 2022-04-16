@@ -66,16 +66,11 @@ For other stuff please go to Catppuccin's Repositories ``https://github.com/orgs
 
 | Dependencies    | Packages                                                                    |
 | --------------- | --------------------------------------------------------------------------- |
-| Vim             | [nvim](https://neovim.io/)                                                  ||
-| Display Manager | [sddm](https://github.com/sddm/sddm)                                        ||
+| Vim             | [nvim](https://neovim.io/)                                                  |
+| Display Manager | [sddm](https://github.com/sddm/sddm)                                        |
 | Visualizer      | [Cava](https://github.com/karlstav/cava)                                    |
-| Boot Logo       | [Plymouth](https://wiki.archlinux.org/title/plymouth)               
-| Color           | [Redshift](https://wiki.archlinux.org/title/redshift) |
-| Dialog          | [yad](https://github.com/v1cont/yad)|
-| GTK Themer      | [LXappearance](https://wiki.lxde.org/en/LXAppearance)
-
-# Configuring
-The configs are located at ``~/.configs/``. Please go to this [page](./Configuring) for more info at configuring.
-
-# Keybinds
+| Boot Logo       | [Plymouth](https://wiki.archlinux.org/title/plymouth)                       |
+| Color           | [Redshift](https://wiki.archlinux.org/title/redshift)                       |
+| Dialog          | [yad](https://github.com/v1cont/yad)                                        |
+| GTK Themer      | [LXappearance](https://wiki.lxde.org/en/LXAppearance)                       |
 
