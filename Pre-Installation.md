@@ -1,5 +1,5 @@
 # Dependencies
-First you need a Operating System, I recommend [Archcraft](https://archcraft.io) because it has pre installed packages so you won't go to the hassle of installing dependencies and installing [Arch Linux](https://archlinux.org) plus you get access to the AUR. Or you can use [Manjaro](https://manjaro.org), [Arco](https://arcolinux.com), [Pop OS](https://pop.system76.com/), [Gento](https://www.gento.org), or [Arch Linux](https://archlinux.org) it doesn't matter
+First you need a Operating System, I recommend [Archcraft](https://archcraft.io) because it has pre installed packages so you won't go to the hassle of installing dependencies and installing [Arch Linux](https://archlinux.org) plus some configuration works best on that OS. Or you can use [Manjaro](https://manjaro.org), [Arco](https://arcolinux.com), [Pop OS](https://pop.system76.com/), [Gento](https://www.gento.org), or [Arch Linux](https://archlinux.org) it doesn't matter
 
 You need to install this dependencies manually if your not in [Arch Linux](https://archlinux.org), If you are this will automatically install this for you in the [install script](https://github.com/Deathemonic/Cat-Dots)
 
