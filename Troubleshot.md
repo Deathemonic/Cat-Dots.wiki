@@ -1,5 +1,8 @@
 # Fixes
 
+## Brightness and Network doesn't show
+Please to the [configuration page](https://github.com/Deathemonic/Cat-Dots/wiki/Configuring) for a fix on that
+
 ## Fonts not showing
 Please install the necessary [fonts](https://github.com/Deathemonic/Cat-Dots/wiki/Pre-Installation#fonts)
 
