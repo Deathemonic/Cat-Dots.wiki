@@ -31,6 +31,7 @@ Next Click the extension and then go to Themes and enable Dark Theme and then se
 ``
 First Box Color: #89DCEB | Second Box Color: #1E1E2E | Third Box Color: #1A1826 | Fourth Box Color: #161320 | Fifth Box Color: #D9E0EE | Sixth Box Color: #988BA2 | Seventh Box Color: #302D41
 ``
+
 It should look like this:
 
 ![Enhancer Preview](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/EnhancerYT.png)
