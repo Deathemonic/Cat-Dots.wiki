@@ -5,6 +5,7 @@ The configs are located at ``~/.config/``.
   ``~/.config/kitty/colors.conf`` - Terminal Colors
   
   ``~/.config/polybar/colors.ini`` - Top Bar Colors
+
   ``~/.config/rofi/config/colors.rasi`` - Menu Colors
   
   ``~/.config/cava/config`` - Visualizer Colors
@@ -39,11 +40,9 @@ The configs are located at ``~/.config/``.
     link/ether 00:22:68:ae:5e:7d brd ff:ff:ff:ff:ff:ff
   ```
 
-  For wireless it usually starts with ``wl``
+  For wireless it usually starts with ``wl``, For wired it usually starts with ``eno`` or ``eth``**
 
-  For wired it usually starts with ``eno`` or ``eth``
-
-  Please refer to this [guide from polybar's wiki](https://github.com/polybar/polybar/wiki/Module:-network)
+  _**Please refer to this [guide from polybar's wiki](https://github.com/polybar/polybar/wiki/Module:-network)**_
 
   For the backlight, You need to change this line with your card:
   
@@ -51,7 +50,7 @@ The configs are located at ``~/.config/``.
   
   You can check your card by typing this on your terminal ``ls -1 /sys/class/backlight/``
   
-  For setting your backlight refer to this [guide from archlinux wiki](https://wiki.archlinux.org/title/backlight), And for check this [guide from polybar too.](https://github.com/polybar/polybar/wiki/Module:-backlight)
+  _**For setting your backlight refer to this [guide from archlinux wiki](https://wiki.archlinux.org/title/backlight), And for check this [guide from polybar too.](https://github.com/polybar/polybar/wiki/Module:-backlight)**_
 
 - To change the keybinds if you don't like what is setup edit ``~/.config/sxhkd/sxhkdrc``, There some videos from YouTube on a guide on for to configure this. Also there some stuff you want to change:
   
