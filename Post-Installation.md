@@ -1,6 +1,8 @@
 # Extra Setup
 If your still not satisfied there's more configuration make it Catppuccin as ever, you might need Catppuccin official repo **``https://github.com/catppuccin/catppuccin``** for reference
 
+Note: ~ = Your $HOME directory
+
 ## Spotify
 Starting of spotify you need this dependencies
 [**Spicetify**](https://spicetify.app/)
@@ -10,7 +12,8 @@ I recommend install a ad-block plugin first if you don't want ads
 _**You can use this [guide](https://github.com/catppuccin/spicetify) on how to install catppuccin theme in spotify**_
 
 ![Dribblish Preview](https://github.com/Deathemonic/Cat-Dots/blob/main/Screenshots/Spotify/Spotify-2.png)
-For Dribblish Catppuccin Theme first install [dribblish](https://github.com/spicetify/spicetify-themes/tree/master/Dribbblish) after that you can use this file and paste in into the directory ``$HOME/.config/spicetify/Themes/Dribbblish/`` it might promt you to replace the file, replace it
+
+For Dribblish Catppuccin Theme first install [dribblish](https://github.com/spicetify/spicetify-themes/tree/master/Dribbblish) after that you can use this file and paste in into the directory ``~/.config/spicetify/Themes/Dribbblish/`` it might promt you to replace the file, replace it
 
 Note: This might replace the dark dribblish theme
 
@@ -45,7 +48,7 @@ To install it follow this guide:
 1. Type `about:config` into your URL bar. Click on the **I accept the risk** button if you're shown a warning.
 2. Seach for **`toolkit.legacyUserProfileCustomizations.stylesheets`**, **`layers.acceleration.force-enabled`**, **`gfx.webrender.all`** and **`svg.context-properties.content.enabled`** and set them to **`true`**.
 3. Go to your profile folder:
-    `$HOME/.mozilla/firefox/######.default-release/`
+    `~/.mozilla/firefox/######.default-release/`
 4. If it doesn't exist already create a folder called `chrome`.
 5. Copy this ``[userchrome.css]()`` into that folder
 
