@@ -10,6 +10,8 @@ chmod +x install.sh
 After that there should should text output if it says **done** the installation is done.
 
 **The installer will automatically install some dependencies packages including fonts**
+
+**I recommend going to [Post-Installation](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) for extra configurations**
 # Manual Method
 This useful if you want to install a specific config, First make a directory on where to put your files like ``~/.dotfiles`` or anything you can name it whatever you want and then go to that directory you just created and clone the repo by opening your terminal and cd to the directory you made, after copy and paste this command in your terminal
 ```sh
