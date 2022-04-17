@@ -1,7 +1,7 @@
 # Extra Setup
 If your still not satisfied there's more configuration make it Catppuccin as ever, you might need Catppuccin official repo **``https://github.com/catppuccin/catppuccin``** for reference
 
-Note: ~ = Your $HOME directory
+Note: ``~`` = Your ``$HOME`` directory
 
 ## Spotify
 Starting of spotify you need this dependencies
