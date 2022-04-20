@@ -17,7 +17,7 @@ The configs are located at ``~/.config/``.
   ``~/.Xresources.d/colors`` - Xresource Colors
   
 - To change how many workspaces you want, Change the ``~/.config/bspwm/bspwmrc`` at _line 45_.
-- To change menu location, you gonna edit the ``.rasi`` files located at ``~/.config/rofi/config``, You might need a little knowledge about rofi, Here's the [manpage](https://github.com/davatorium/rofi#manpage) but the only things you gonna change is the string: ``location:``.
+- To change menu location, you gonna edit the ``.rasi`` files located at ``~/.config/rofi/config``, You might need a little knowledge about rofi, Here's the [manpage](https://github.com/davatorium/rofi/blob/next/doc/rofi-theme.5.markdown) but the only things you gonna change is the string: ``location:``.
 - For polybar everthing is located at ``~/.config/polybar``, If you want to change the startup edit ``~/.config/polybar/launch.sh``, If you want to change the how update notify works edit ``~/.config/polybar/updates.sh``, For the modules edit ``~/.config/polybar/modules.ini`` but please read the [polybar wiki](https://github.com/polybar/polybar/wiki) if you don't know how polybar works same as the config ``~/.config/polybar/config.ini``. For the bluetooth go to this [Github repo](https://github.com/nickclyde/rofi-bluetooth) if you want to configuree it, And for the network edit ``~/.config/networkmanager-dmenu/config.ini`` and ``~/.config/networkmanager-dmenu/nmd.ini`` there's some comments in those files that helps you if you want to change something.
 
   Also there's some stuff you need to change if the wifi, battery, or brightness doesn't show in your polybar
