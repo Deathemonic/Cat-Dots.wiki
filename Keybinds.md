@@ -10,7 +10,7 @@
 | Internet                           | ``Win + I``        |
 | Bluetooth                          | ``Win + B``        |
 | Browser                            | ``Win + Shift + B`` |
-| Text Editor                        | `` Win + Shift +N`` |
+| Text Editor                        | ``Win + Shift +N`` |
 | File Manager                       | ``Win + E``     |
 | Vim                                | ``Win + Alt + V``   |
 | Neovim                             | ``Win + Alt + N``   |
@@ -23,9 +23,9 @@
 | Screenshot (10 sec)                | ``Shift + Print`` |
 | Screenshot (Window)                | ``Ctrl + Print`` |
 | Screenshot (Area)                  | ``Ctrl + Alt + Print`` |
-| Brightness                         | _``You're brightness keys``_ |
-| Volume                             | _``You're volume keys``_ |
-| Music                              | _``You're music keys``_ | 
+| Brightness                         | _``Your brightness keys``_ |
+| Volume                             | _``Your volume keys``_ |
+| Music                              | _``Your music keys``_ | 
 | Close App                          | ``Win + Shift + X`` |
 | Reload Keybinds                    | ``Win + Esc`` |
 | Kill Window                        | ``Ctrl + Alt + Esc`` |
