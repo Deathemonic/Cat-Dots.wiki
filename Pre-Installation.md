@@ -1,72 +1,86 @@
 # Dependencies
-First you need a Operating System, I recommend [Archcraft](https://archcraft.io) because it has pre installed packages so you won't go to the hassle of installing dependencies and installing [Arch Linux](https://archlinux.org) plus some configuration works best on that OS. Or you can use [Manjaro](https://manjaro.org), [Arco](https://arcolinux.com), [Pop OS](https://pop.system76.com/), [Gento](https://www.gento.org), or [Arch Linux](https://archlinux.org) it doesn't matter
 
-You need to install this dependencies manually if your not in [Arch Linux](https://archlinux.org), If you are this will automatically install this for you in the [install script](https://github.com/Deathemonic/Cat-Dots)
+| Packages                                                                                      |  Use                    | 
+| --------------------------------------------------------------------------------------------- |  ---------------------  | 
+| [bspwm](https://github.com/baskerville/bspwm)                                                 |  Window Manager         | 
+| [sxhkd](https://github.com/baskerville/sxhkd) or [swhkd](https://github.com/waycrate/swhkd)   |  Keybinds               | 
+| [alacritty](https://github.com/alacritty/alacritty)                                           |  Terminal               | 
+| [picom](https://github.com/fdev31/picom)                                                      |  Compositor             | 
+| [rofi](https://github.com/davatorium/rofi)                                                    |  Menu                   | 
+| [dunst](https://dunst-project.org/)                                                           |  Notification           |
+| [libnotify](https://github.com/GNOME/libnotify)                                               
+| [polybar](https://github.com/polybar/polybar)                                                 |  Panel                  | 
+| [i3lock-color](https://github.com/Raymo111/i3lock-color)                                      |  Lockscreen             |
+| [x11](https://wiki.archlinux.org/title/xorg)                                                  |  Display Server         |
+| [feh](https://feh.finalrewind.org/)                                                           |  Wallpaper Manager      |
+| [brightnessctl](https://github.com/Hummer12007/brightnessctl)                                 |  Brightness Controller  |
+| [imagemagick](https://www.imagemagick.org)                                                    |  Image Processing       |
+| [yad](https://github.com/v1cont/yad)                                                          |  Dialog                 |
+| [xclip](https://github.com/astrand/xclip)                                                     |  Clipboard              |
+| [maim](https://github.com/naelstrof/maim)                                                     |  Screenshot             |
+| [ffmpeg](https://github.com/FFmpeg/FFmpeg)                                                    |  Screenrecord           |
+| [gpick](https://github.com/thezbyg/gpick)                                                     |  Color Picker           |
+| [gnome-polkit](https://wiki.archlinux.org/title/Polkit#Installation)                          |  Passwords              |
+| [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils)                              |  XDG Tools              |
+| [xdg-user-dir](https://wiki.archlinux.org/title/XDG_user_directories)                         |  User Directories       |
+| [xsettingsd](https://codeberg.org/derat/xsettingsd)                                           |  Live Theming           | 
+| [networkmanager](https://wiki.archlinux.org/title/NetworkManager)                             |  Networking             |
+| [python3.10+](https://www.python.org)                                                         |  Scripts                |
+| [gobject-introspection](https://gitlab.gnome.org/GNOME/gobject-introspection)                 |  Gobject                |
+| [pygobject](https://pygobject.readthedocs.io)                                                 |  Python Gobject         |
+| [playerctl](https://github.com/altdesktop/playerctl)                                          |  Media Controller       |
+| [pamixer](https://github.com/cdemoulins/pamixer)                                              |  Audio Controller       |
+| [pipewire](https://wiki.archlinux.org/title/PipeWire)                                         |  Audio                  |
+| pipewire-pulse
+| pipewire-alsa
+| wireplumber
+| [gtk3](https://www.gtk.org/)                                                                  |  Theming                |
+| [gtk4](https://www.gtk.org/) 
+| gtk-engine-murrine
+| gnome-themes-extra 
 
-**Needed Dependencies**
-
-| Dependencies    | Packages                                                                    |
-| --------------- | --------------------------------------------------------------------------- |
-| WM              | [bspwm](https://github.com/baskerville/bspwm)                               |
-| Keybinds        | [sxhkd](https://github.com/baskerville/sxhkd)                               |
-| Terminal        | [kitty](https://github.com/kovidgoyal/kitty)                                |
-| Shell           | [zsh](https://wiki.archlinux.org/title/zsh) and [omz](https://ohmyz.sh/)    |
-| Compositor      | [Picom](https://github.com/ibhagwan/picom-ibhagwan-git)                     |
-| Launcher        | [Rofi](https://github.com/davatorium/rofi)                                  |
-| Notification    | [Dunst](https://dunst-project.org/)                                         |
-| Bar             | [Polybar](https://github.com/polybar/polybar)                               |
-| Lockscreen      | [i3lock-color](https://github.com/Raymo111/i3lock-color)                    |
-
-**Other Dependencies**
+**Optional Dependencies**
 
 | Dependencies        | Packages                                                                     |
 | ------------------- | ---------------------------------------------------------------------------- |
-| Display Server      | [Xorg](https://wiki.archlinux.org/title/xorg)                                |
-| Theming (GTK)       | [GTK3](https://www.gtk.org/)                                                 |
-| Audio (Pulse)       | [Pulseaudio](https://wiki.archlinux.org/title/PulseAudio)                    |
-| Audio (Alsa)        | [Alsa](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture)   |
-| Brightness          | [brightnessctl](https://github.com/Hummer12007/brightnessctl)                |
-| Volume              | [volumectl](https://github.com/vially/volumectl)                             |
-| Bluetooth           | [bluez](https://wiki.archlinux.org/title/bluetooth)                          |
-| Bluetooth Rofi      | [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth)                |
-| Image Viewer        | [feh](https://feh.finalrewind.org/)                                          |
-| Network Dmenu       | [networkmanager-dmenu](https://github.com/firecat53/networkmanager-dmenu)    |
-| Password Promt      | [gnome-polkit](https://wiki.archlinux.org/title/Polkit#Installation)         |
 | Music Daemon        | [MPD](https://wiki.archlinux.org/title/Music_Player_Daemon)                  |
 | MPD Client          | [ncmpcpp](https://git.janouch.name/p/nncmpp/)                                |
-| Super Key           | [ksuperkey](https://github.com/hanschen/ksuperkey)                           |
-
-**Extra Dependencies**
-+ **Extra GTK Dependencies** 
-  * [gnome-themes-extra](https://gitlab.gnome.org/GNOME/gnome-themes-extra)
-  or
-  * [gnome-themes-standard](https://github.com/cosimoc/gnome-themes-standard)
-  * [Murrine Engine](https://wiki.ubuntu.com/Artwork/Documentation/Murrine)
-+ **Extra Pulseaudio Dependencies**
-  * [pulseaudio-alsa](https://archlinux.org/packages/?name=pulseaudio-alsa)
-  * [pulseaudio-bluetooth](https://archlinux.org/packages/?name=pulseaudio-bluetooth)
-+ **Extra Alsa Dependencies**  
-  * [alsa-utils](https://archlinux.org/packages/?name=alsa-utils)
+| Mpris Daemon        | [mpdris2](https://github.com/eonpatapon/mpDris2)                             |
 
 ### Full Dependencies from the installation script (AUR)
-___bspwm-git sxhkd-git polybar-git rofi zsh kitty picom-ibhagwan-git dunst gtk3 gtk-engine-murrine gnome-themes-extra alsa alsa-utils feh volumectl brightnessctl bluetoothctl i3lock-color ksuperkey sddm rofi-bluetooth-git yad networkmanager-dmenu-git cava nerd-fonts-jetbrains-mono ttf-jetbrains-mono ttf-iosevka ttf-iosevka-nerd xclip pulseaudio pulseaudio-alsa pulseaudio-bluetooth xbrightness xcolor mpd ncmpcpp mpc zathura polkit-gnome xfce4-power-manager viewnior maim___
+___bspwm sxhkd \
+    polybar rofi zsh alacritty picom-ftlabs-git dunst \
+    gtk3 gtk4 gtk-engine-murrine gnome-themes-extra \
+    pipewire pipewire-alsa pipewire-pulse pipewire-jack wireplumber alsa-utils pamixer \
+    feh brightnessctl bluez-utils i3lock-color \
+    yad xclip stalonetray maim gpick imagemagick ffmpeg \
+    nerd-fonts-jetbrains-mono ttf-jetbrains-mono ttf-sarasa-gothic ttf-roboto \
+    mpd mpdris2 ncmpcpp playerctl \
+    polkit-gnome xfce4-power-manager \
+    libnotify notify-send-py \
+    xdg-utils xdg-user-dirs xdo xsettingsd \
+    python3 pypy3 python-gobject___
 
-## Note
-I won't provide specific installation of the packages of every distro, Also **Other Dependencies** are still needed, For missing dependencies in the list please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues), The **Optional Dependencies** is on the [Post-Installion](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) page
 
 # Fonts
 It important to install the required font for this installation or else it might look weird like Font Icons
 ## Installing Fonts
 You need this following Fonts:
 * Normal Fonts
+  * [Roboto](https://fonts.google.com/specimen/Roboto)
+* Mono Fonts
   * [Jetbrains Mono](https://www.jetbrains.com/mono/)
-  * [Iosevka](https://github.com/be5invis/Iosevka)
 * Nerd Fonts
   * [Jetbrains Mono Nerd Font](https://www.nerdfonts.com/font-downloads)
-  * [Iosevka Nerd Font](https://www.nerdfonts.com/font-downloads)
-* Optional
-  * [Font Awesome](https://fontawesome.com)
-  * [Material Font](https://developers.google.com/fonts/docs/material_icons)
+* Gyphs Fonts
+  * [Phosphor Icons](https://phosphoricons.com)
+* CJK Fonts (Optional)
+  * [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic)
+
+  or
+
+  * [Noto CJK](https://github.com/notofonts/noto-cjk)
+
 
 ## Note
-You must enable UTF-8 or else icon fonts won't work but most distros already enable it at default
+You must enable UTF-8 encoding or else icon fonts won't work but most distros already enable it at default
