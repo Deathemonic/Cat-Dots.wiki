@@ -12,7 +12,6 @@
       * [Optional Dependencies](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#optional-dependencies)
       * [Configure](./Configuring)
       * [Keybinds](./Keybinds)
-- [Troubleshot](./Troubleshot)
 - [FAQ](./FAQ)
 
 
