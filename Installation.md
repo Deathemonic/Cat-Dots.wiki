@@ -1,63 +1,144 @@
-## Quick Note
-My dotfiles are configured at _**``1280x800 resolution 96x 96 dpi``**_, You might have to configure some stuff if you have a custom resolution but most case it just this doesn't effect if you see like fonts miss placed or some stuff miss place if you in counter those problems please summit a [issue](https://github.com/Deathemonic/Cat-Dots/issues)
-
 # Quick and Easy Method
-To install the dots you need to download the ``install.sh`` in the [release](https://github.com/deathemonic/cat-dots/releases), and after that open up your terminal and make sure you cd in the directory where the downloaded file is located and then copy and paste this command in your terminal
+Just paste this command at your terminal and you need to have internet
+
 ```sh
-chmod +x install.sh
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/Deathemonic/Cat-Dots/main/install.sh)"
+```
+
+> **Note:** <br>
+> You need ``curl`` and ``git`` installed in your system
+> Also if you are not using ``archlinux`` the installer won't install the dependencies automatically you have to manually install them
+> Check out this [link](https://github.com/Deathemonic/Cat-Dots/wiki/Pre-Installation#dependencies) for the list of dependencies
+
+or you can clone the repository and run the installer directly
+
+```sh
+git clone https://github.com/Deathemonic/Cat-Dots.git && cd Cat-Dots
 ./install.sh
 ```
-After that there should should text output if it says **done** the installation is done.
 
-**The installer will automatically install some dependencies packages including fonts**
-
-**I recommend going to [Post-Installation](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation) for extra configurations**
-# Manual Method
-This useful if you want to install a specific config, First make a directory on where to put your files like ``~/.dotfiles`` or anything you can name it whatever you want and then go to that directory you just created and clone the repo by opening your terminal and cd to the directory you made, after copy and paste this command in your terminal
-```sh
-git clone https://github.com/deathemonic/cat-dots.git
-``` 
-And press enter it should download the repo after that you can cd to the repo and you can manually copy the config in your configuration folder
 ## Manual Copy
-First you might need a backup this is in case you don't like the dotfiles and you want to change it back or if you made a mistake  and you want to revert back
+> **Note:** <br>
+> First up install the dependencies need if not the dotfiles doesn't work.
+> Check out this [link](https://github.com/Deathemonic/SweetDots/wiki/Documentation#dependencies) for the list of dependencies
 
-The things you might want to backup are:
-- ``~/.config/bspwm/bspwmrc``
-- ``~/.config/sxhkd/sxhkdrc``
-- ``~/.config/polybar/*``
-- ``~/.config/rofi/*``
-- ``~/.config/kitty/*``
-- ``~/.config/dunst/*``
-- ``~/.config/picom.conf``
-- ``~/.zshrc``
-- ``~/.Xresources``
-- ``~/.vimrc``
-- ``~/.local/bin/*``
-- ``~/.ncmpcpp/config`` or ``~/.config/ncmpcpp/config``
-- ``~/.mpd/mpd.conf`` or ``~/.config/mpd/mpd.conf``
-Make sure put them into a backup folder
-
-There's also some other configs need to be backup but they all depending that if they already exist in your computer
-- ``~/.config/cava/*``
-- ``~/.config/networkmanager-dmenu/*``
-- ``~/.config/nvim/*``
-- ``~/.config/spicetify/Themes/Dribbblish/color.ini``
-- ``~/.config/zathura/*``
-- ``~/.startpage/*``
-- ``~/.Xresources.d/*``
-
-After this manually copy the files to their location
-
-There are folder names to the cloned repo this will guide you where to put the folder
+1. Clone the repo and go to that directory
+	
 ```sh
-$ ls
-config  fonts  home  local
-$
+git clone https://github.com/Deathemonic/Cat-Dots.git && cd Cat-Dots
 ```
-The ``config`` folder contains all of the configurations and all of those are put in ``~/.config``
 
-The ``fonts`` folder contains fonts and all of those are put in ``~/.fonts``
+2. Make a backup folder for the conflicting folders and configs
+	
+```sh
+mkdir ~/.backups
+```
 
-The ``home`` folder contains other configuration and all of those are put in ``~``
+3. Move the conflicting folders to the backup folder depending if you have them
 
-The ``local`` folder contains scripts and all of those are put in ``~/.local`` (Note: The local folder has sub-directories)
+```sh
+mv ~/.config/bspwm ~/.backups
+mv ~/.config/mpDris2 ~/.backups
+mv ~/.config/user-dirs/dirs ~/.backups
+mv ~/.mpd ~/.backups
+mv ~/.ncmpcpp ~/.backups
+```
+
+4. Copy the ``cat-configs`` to your ``~/.config``
+	
+```sh
+cp -rf cat-configs ~/.config
+```
+
+5. Copy the bspwm folder you config in your ``~/.config``
+
+```sh
+cp -rf bspwm ~/.config
+```
+
+6. Change the scripts into exutables
+
+```sh
+chmod +x ~/.config/cat-configs/bin/system/*
+chmod +x ~/.config/cat-configs/bin/utilities/*
+```
+
+7. Copy the home configs to your home directory ``~``
+
+```sh
+cp -rf misc/home ~
+```
+
+8. Install the extra fonts
+
+	* Archlinux:
+		1. Go to ``misc/fonts`` directory
+
+		```sh
+		cd misc/fonts
+		```
+
+		2. Add the ``sha256`` to the ``PKGBUILD``
+
+		```sh
+		makepkg -g >> PKGBUILD
+		```
+
+		3. Install the fonts using makepkg
+
+		```sh
+		makepkg -si
+		```
+
+	* Other Distros
+		1. Download the official phosphor fonts
+		
+    	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/bold/Phosphor-Bold.ttf
+
+    	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/duotone/Phosphor-Duotone.ttf
+		
+    	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/fill/Phosphor-Fill.ttf
+
+    	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/light/Phosphor-Light.ttf
+
+    	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/regular/Phosphor.ttf
+
+    	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/thin/Phosphor-Thin.ttf
+
+		2. Copy them to your ``/usr/share/fonts`` or ``~/.fonts``
+
+		```sh
+		sudo cp Phosphor-Bold.ttf /usr/share/fonts/TTF/Phosphor-Bold.ttf
+		sudo cp Phosphor-Duotone.ttf /usr/share/fonts/TTF/Phosphor-Duotone.ttf
+		sudo cp Phosphor-Fill.ttf /usr/share/fonts/TTF/Phosphor-Fill.ttf
+		sudo cp Phosphor-Light.ttf /usr/share/fonts/TTF/Phosphor-Light.ttf
+		sudo cp Phosphor.ttf /usr/share/fonts/TTF/Phosphor.ttf
+		sudo cp Phosphor-Thin.ttf /usr/share/fonts/TTF/Phosphor-Thin.ttf
+		```
+
+9. Install the gtk themes and icons
+
+	* GTK
+
+		```sh
+		git clone --recurse-submodules https://github.com/catppuccin/gtk.git cat-gtk
+		cd cat-gtk
+		# You can use either venv or virtualenv
+		python3 -m venv venv
+		source ./venv/bin/activate
+		pip install -r requirements.txt
+		# Themes must be insalled at the user themes directory
+		python3 install.py all -a all -s standard -d ~/.themes
+		```
+
+	* Icons
+
+		```sh
+		git clone https://github.com/catppuccin/papirus-folders.git cat-folders
+    	cd cat-folders
+		# Icons must be installed at the user icons directory
+    	wget -qO- https://git.io/papirus-icon-theme-install | DESTDIR="$HOME/.icons" sh
+    	cp -r ./src/* ~/.icons/Papirus
+		# Use the modified papirus-folders script
+    	cp ./papirus-folders ~/.local/bin
+		```
