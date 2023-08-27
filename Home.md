@@ -1,15 +1,7 @@
-## Welcome to the Wiki Page
-It more like a guide page but it shows you how to install the dots and to troubleshoot some problems in case you run in to them.
-
 ## About
-It's based on Manas140's dotfiles but I tweaked it added some extra stuff.
+I was using [Manas140's dotfiles](https://github.com/Manas140/dotfiles) and I was bored so I tweaked it and use catppuccin as the colorscheme.
 
-This dots uses BSPWM as a window manger, it's tiling windows manger similar to dwm or i3. It uses SXHKD as it's key daemon. And this dots uses Catppuccin Color Palette.
-
-But unlike most dotfiles this comes with a full ass intruction set, and a installation script so it's easy to install.
-
-The dots are customizable you can change it to light theme, mix the colors, change some configuration, or even change color pallete it all up to you.
-
+This dotfiles uses BSPWM as a window manger, it's tiling windows manger similar to dwm or i3. It uses SXHKD as it's key daemon.
 
 ## Navigation
 **You can use the sidebar to navigate**
