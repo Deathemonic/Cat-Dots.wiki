@@ -9,8 +9,6 @@
       * [Manual Method](https://github.com/Deathemonic/Cat-Dots/wiki/Installation#manual-method)
     * [Post Installation](Post-Installation)
       * [Extra Setup](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#extra-setup)
-      * [Optional Dependencies](https://github.com/Deathemonic/Cat-Dots/wiki/Post-Installation#optional-dependencies)
-      * [Configure](./Configuring)
       * [Keybinds](./Keybinds)
 - [FAQ](./FAQ)
 
