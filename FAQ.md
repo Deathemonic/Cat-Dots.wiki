@@ -1,23 +1,11 @@
-### Why you made this?
-Because I was bored and I want to upload something in r/unixporn
+### Why black screen when opening bspwm?
+You didn't install any dependencies for this dotfiles, here is the list of dependencies needed to use the dotfiles https://github.com/Deathemonic/Cat-Dots/wiki/Pre-Installation#dependencies
 
-### Is it worth providing this level of instructions?
-Yes, Because this is insure that when you install the dotfiles everything works
-
-### How long is been worked?
-I've worked on this over a month
+### I installed the dependencies and still black screen but other stuff is showing?
+Usually this just the wallpaper manager try installing feh or try redirect feh to another image path. If not the scripts must be broken if so please submit an issue https://github.com/Deathemonic/Cat-Dots/issues
 
 ### If I install this dotfiles will it destroy my configs?
 No, It will make backups on your configs unless you use the installer
 
-### Why you made a wiki instead of using the README.md?
-Because the wiki is easier to navigate
-
-### Do you have another dotfiles?
-At the moment I only have 2 dotfiles uploaded in my github but I'm working on a pastel berry
-
-### What OS are you using?
-I use Archcraft BTW
-
-### Why there's so much information for just a simple dotfiles?
-Because I want people to know how to troubleshot the dotfiles if they run into problems and I want this as a template in my next project
+### Why no hyprland?
+Nah
