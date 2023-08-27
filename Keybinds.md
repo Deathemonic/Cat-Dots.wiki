@@ -1,20 +1,23 @@
+WIP
+
 | Actions                            | Keys           |
 | ---------------------------------- | -------------- |
 | Terminal                           | ``Win + Enter``     |
-| Launcher                           | ``Win`` or ``Alt + F1`` |
-| Network                            | ``Win + N``        | 
-| Runner                             | ``Win + R``        |
-| Music                              | ``Win + M``        |
-| Power                              | ``Win + P``        |
-| Screenshot                         | ``Win + S``        |
-| Internet                           | ``Win + I``        |
-| Bluetooth                          | ``Win + B``        |
-| Browser                            | ``Win + Shift + B`` |
-| Text Editor                        | ``Win + Shift +N`` |
 | File Manager                       | ``Win + E``     |
-| Vim                                | ``Win + Alt + V``   |
-| Neovim                             | ``Win + Alt + N``   |
-| File Manager (CLI)                 | ``Win + Alt + R`` |
+| Launcher                           | ``Win + A`` |
+| Runner                             | ``Win + R``        |
+| Window                             | ``Win + W``        |
+| Power                              | ``Win + P``        |
+| Screenshot                         | ``Win + Shift + S``        |
+| Network                            | ``Win + Shift + N``        |
+| File Browser                       | ``Win + Shift + F``        | 
+| Pallete Changer                    | ``Win + Shift + P``        | 
+| Screenshot                         | ``Win + Shift + S``        |
+| Screenrecord                       | ``Win + Shift + R``        | 
+| Browser                            | ``Win + Shift + W`` |
+| Text Editor                        | ``Win + Shift + T`` |
+| Neovim                             | ``Win + Alt + V``   |
+| File Manager (CLI)                 | ``Win + Alt + E`` |
 | Htop                               | ``Win + Alt + H``   |
 | Lockscreen                         | ``Ctrl + Alt + L`` |
 | Screenshot (Rofi)                  | ``Win + Shift + S`` |
@@ -34,7 +37,7 @@
 | Split (Horizontal)                 | ``Win + H`` |
 | Split (Vertical)                   | ``Win + V`` |
 | Preselect (Ratio)                  | ``Win + Ctrl + {1-9}`` |
-| Fullscreen                         | ``Win + F`` |
+| Fullscreen                         | ``F11`` |
 | Floating                           | ``Win + Space`` |
 | Pseudo Tiled                       | ``Win + Alt + P`` |
 | Tiled                              | ``Win + Alt + T`` |
