@@ -19,5 +19,8 @@ sed -i 's/panel\/music-status\.sh --scroll/panel\/music-status\.sh --status/g' "
 
 To enable zscroll just do it in vise versa
 
+## Old Dotfiles
+If you want the old version of this dotfiles you can find them in the [releases](https://github.com/Deathemonic/Cat-Dots/releases) page or the [archive](https://github.com/Deathemonic/Cat-Dots/tree/archive) branch
+
 ## Nix
 WIP
