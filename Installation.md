@@ -74,11 +74,13 @@ cp -rf misc/home ~
 	* Archlinux:
 		1. Go to ``misc/fonts`` directory
 
+
 		```sh
 		cd misc/fonts
 		```
 
 		2. Add the ``sha256`` to the ``PKGBUILD``
+
 
 		```sh
 		makepkg -g >> PKGBUILD
@@ -86,13 +88,15 @@ cp -rf misc/home ~
 
 		3. Install the fonts using makepkg
 
+
 		```sh
 		makepkg -si
 		```
 
-	* Other Distros
+	* Other Distros:
 		1. Download the official phosphor fonts
 		
+
     	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/bold/Phosphor-Bold.ttf
 
     	> https://raw.githubusercontent.com/phosphor-icons/web/master/src/duotone/Phosphor-Duotone.ttf
