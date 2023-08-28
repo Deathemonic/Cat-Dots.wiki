@@ -18,3 +18,6 @@ sed -i 's/panel\/music-status\.sh --scroll/panel\/music-status\.sh --status/g' "
 ```
 
 To enable zscroll just do it in vise versa
+
+## Nix
+WIP
