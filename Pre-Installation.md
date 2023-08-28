@@ -9,7 +9,8 @@
 | [rofi](https://github.com/davatorium/rofi)                                                    |  Menu                   | 
 | [dunst](https://dunst-project.org/)                                                           |  Notification           |
 | [libnotify](https://github.com/GNOME/libnotify)                                               
-| [polybar](https://github.com/polybar/polybar)                                                 |  Panel                  | 
+| [polybar](https://github.com/polybar/polybar)                                                 |  Panel                  |
+| [zscroll](https://github.com/noctuid/zscroll)                                                 |  Text Scrolling         |
 | [i3lock-color](https://github.com/Raymo111/i3lock-color)                                      |  Lockscreen             |
 | [x11](https://wiki.archlinux.org/title/xorg)                                                  |  Display Server         |
 | [feh](https://feh.finalrewind.org/)                                                           |  Wallpaper Manager      |
